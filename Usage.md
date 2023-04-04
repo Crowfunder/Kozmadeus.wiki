@@ -1,4 +1,3 @@
-# Usage
 **Some of the not-so-very-obvious GUI elements have tooltip explanations once you hover your mouse over them!**
 
 For more detailed rundown on User Interface options see [Bundled User Interfaces](https://github.com/Crowfunder/Kozmadeus/wiki/User-Interfaces#graphical-user-interface).
