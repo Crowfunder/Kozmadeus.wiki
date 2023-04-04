@@ -1,5 +1,6 @@
 # Welcome to Kozmadeus Wiki!
 ![banner](https://media.discordapp.net/attachments/955809154105217124/1087392414253203547/Kozmadeus_full_logo.png)
+
 **Kozmadeus** is a modular 3D model importer for Spiral Knights ([Clyde](https://github.com/threerings/clyde)). A direct successor of [Bootshuze](https://github.com/Puzovoz/Bootshuze) and [Bootshuze-GUI](https://github.com/Crowfunder/Bootshuze-GUI) completely revamping the design and codebase, as well as adding numerous QOL improvements along with new options. 
 
 This wiki will attempt to explain as much as possible about the inner workings and structures of the program, in case any info is missing the wiki will be updated regularly.
