@@ -64,7 +64,7 @@ This is a special method that is the only fully-working rigged model importing m
 <br>**Note:** Mind the Collada module limitations, see  "Collada/Limitations and Known Issues" documentation section
 
 6. **Export the model in "Collada (.dae)"**
-<br>**Note:** In the exporting window, it may be necessary to change the UP and FORWARD axis to **-Y UP** and **-Z FORWARD**, or rotate the model by X -90 degrees in XYZ Euler as Blender and Clyde use different UP and FORWARD axis
+<br>**Note:** In the exporting window, it may be necessary to change the UP and FORWARD axis to **-Y UP** and **-Z FORWARD**, **or rotate the model by X -90 degrees in XYZ Euler, then press Ctrl+A and apply all transforms** (preferred method_ as Blender and Clyde use different UP and FORWARD axis
 7. Open Kozmadeus, press **"Browse (Ctrl+O)"** and select the recently exported Collada file, select **"Strip Armature Tree"** option and **"Static"** output type, press **"Submit"**
 8. Open Spiralview, import the model according to **"Importing a model in SpiralView"** guide above.
 9. And done! If you followed the instructions carefully you can now use the imported model as a knight armor, or an overlay of another model.
