@@ -89,9 +89,9 @@ The whole tree is constructed out of several bone nodes, that have three attribu
 
 - `<name>` - Bone/Joint Name 
 - `<transform>` - There are two ways of describing transformations:
-<br>**a)** `<translation>`, `<rotation>` and `<scale>`: two separate tags describing bone translation and rotation
+<br>**a)** `<translation>`, `<rotation>` and `<scale>`: three separate tags describing bone translation and rotation
 <br>**b)** `<matrix>`: 4D Matrix representing transformation data
-<br>**Note:** "No transformation" can be done simply by not using any of the following method's tags
+<br>**Note:** "No transformation" can be done simply by not using any of the following method's tags, i.e no rotation eliminates the need for `<rotation>` tag
 - `<children>` - List of children nodes
 
 
